@@ -1,0 +1,4 @@
+interface:
+  display_name: "OKF Gate Steward"
+  short_description: "Assess V-model project gates without passing them"
+  default_prompt: "Use $okf-gate-steward to assess G0–G7 readiness. Do not write human gate dispositions."

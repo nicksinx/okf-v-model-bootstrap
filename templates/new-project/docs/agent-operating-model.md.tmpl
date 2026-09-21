@@ -1,0 +1,36 @@
+# Agent Operating Model
+
+This project uses the **five-service OKF operator model** plus Forge lifecycle MCPs.
+
+## Services (setup order)
+
+1. **Cursor** — primary IDE; reviewer role; Forge MCP host
+2. **Codex** — builder role; dispatch automation via `.codex/hooks.json`
+3. **Claude Code** — tester role
+4. **Xcode + Claude** — integrator / platform-specific work
+5. **Perplexity** — research and overflow substitute deliverables
+
+See `docs/create-new-okf-project-in-*.md` for per-service setup.
+
+## Delivery roles (OKF dispatch)
+
+| Role | Typical runner | Responsibility |
+|------|----------------|----------------|
+| builder | codex / cursor | Implementation |
+| tester | claude | Validation |
+| reviewer | cursor | Review |
+| integrator | xcode-claude / cursor | Merge, OKF promotion, evidence |
+
+Pipeline: `scripts/okf-dispatch init-pipeline` → consume/complete per role.
+
+## Lifecycle planning (Forge)
+
+Forge MCP servers own stage planning (Concept → Build → Launch → Operate → … → Sunset). Promote reviewed outcomes to OKF per `.okf/workflows/okf-forge-lifecycle-bridge.md`.
+
+Forge does **not** replace OKF dispatch for code delivery.
+
+## Apply boundary
+
+- Forge readiness scores and advisory outputs do not auto-promote OKF concepts.
+- Human integrator review required for `verification_status: accepted`.
+- Signed approval receipts required for high-risk Forge actions (see decision 0004 in Project-1 harness).

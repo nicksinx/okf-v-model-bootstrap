@@ -1,0 +1,4 @@
+interface:
+  display_name: "OKF Attention Graph"
+  short_description: "Ranked V-model gaps to code paths"
+  default_prompt: "Use $okf-attention-graph to walk attention items to requirements, tests, and implemented_in paths."

@@ -1,0 +1,4 @@
+.DS_Store
+tmp/
+.okf-runtime/
+# includes disposable SCIP indexes under .okf-runtime/scip/

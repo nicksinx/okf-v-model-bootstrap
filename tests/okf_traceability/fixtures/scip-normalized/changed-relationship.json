@@ -1,0 +1,16 @@
+{
+  "schema_version": "1",
+  "authority": "generated-code-fact-snapshot",
+  "provenance": { "class": "extracted" },
+  "revision": "rev-b-rel",
+  "note": "Fixture. Not graph of record. Not gate authority.",
+  "symbols": [
+    { "id": "sym.caller", "kind": "function" },
+    { "id": "sym.helper", "kind": "function" },
+    { "id": "sym.other", "kind": "function" }
+  ],
+  "documents": ["scripts/lib/fixture_mod.py"],
+  "relationships": [
+    { "from": "sym.caller", "to": "sym.helper", "kind": "reference" }
+  ]
+}

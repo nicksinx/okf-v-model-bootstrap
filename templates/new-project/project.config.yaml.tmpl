@@ -1,0 +1,43 @@
+schema_version: 1
+project_id: __PROJECT_ID__
+name: __PROJECT_NAME__
+template_version: __TEMPLATE_VERSION__
+profile: __PROFILE_NAME__
+profile_version: __PROFILE_VERSION__
+default_branch: __DEFAULT_BRANCH__
+generated_by: launch_project
+generated_at: "__GENERATED_AT__"
+github:
+  owner: "__GITHUB_OWNER__"
+  visibility: __GITHUB_VISIBILITY__
+  create_labels: __GITHUB_CREATE_LABELS__
+  create_templates: __GITHUB_CREATE_TEMPLATES__
+mcp:
+  enabled: true
+  server_name: "forge-lifecycle"
+  transport: "stdio"
+  command: "bash"
+  url: ""
+  data_dir: ".okf/forge"
+  auth_profile: "none"
+  token_source: "env"
+okf:
+  enabled: __OKF_ENABLED__
+  bundle_path: __OKF_BUNDLE_PATH__
+  profile: __OKF_PROFILE__
+  continuous_improvement_path: __OKF_CONTINUOUS_IMPROVEMENT_PATH__
+  v_model: required
+integrations:
+  openwiki:
+    enabled: __OPENWIKI_ENABLED__
+    output_path: openwiki
+    instructions_path: openwiki/INSTRUCTIONS.md
+  okf_readonly_mcp:
+    enabled: false
+    transport: stdio
+    command: scripts/okf-mcp-server
+  attested_computation:
+    enabled: false
+    stability: experimental
+    receipt_path: .okf-runtime/attestations/okf-bundle-receipt.json
+compat_mode: __COMPAT_MODE__

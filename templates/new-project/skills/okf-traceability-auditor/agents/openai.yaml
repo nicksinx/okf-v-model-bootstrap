@@ -1,0 +1,4 @@
+interface:
+  display_name: "OKF Traceability Auditor"
+  short_description: "Fail-closed V-model coverage audit"
+  default_prompt: "Use $okf-traceability-auditor to list missing, circular, or invalid requirement-test links."
