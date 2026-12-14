@@ -33,7 +33,7 @@ Wave 1 (scaffold parity) implemented in Project-1. Full-kit scaffold now copies 
 # Decisions Made
 
 - Keep embedded stubs in `service_operating_files` as sparse-path fallback; bootstrap kit copies win when sources exist
-- Do not copy `.okf/prompts/perplexity-procurelex-research.md` into default scaffold (application-specific; deferred)
+- Do not copy application-specific Perplexity research prompts into default scaffold (deferred)
 
 # Files Changed
 
