@@ -77,7 +77,6 @@ This repository is the OKF V-model bootstrap kit: launcher plus slices A/B/C in 
 - Codex bootstrap update prompt: `.okf/prompts/codex-update-okf-bootstrap-perplexity-integration.md`
 - Codex GitHub publish prompt: `.okf/prompts/codex-update-github-bootstrap-repo.md`
 - Codex share ways of working: `.okf/prompts/codex-share-okf-ways-of-working-updates.md`
-- ProcureLex research (application): `.okf/prompts/perplexity-procurelex-research.md`
 - Post-curation smoke test: `.okf/prompts/perplexity-post-curation-smoke-test.md`
 - Xcode step 4 dry verification: `.okf/prompts/xcode-step4-verification-checklist.md`
 

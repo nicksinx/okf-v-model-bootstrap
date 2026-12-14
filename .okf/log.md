@@ -1,5 +1,13 @@
 # OKF Project Log
 
+## 2026-12-14
+
+### Removed product-specific ProcureLex files from the public kit
+
+- Removed `intake/procurelex.yaml` and `.okf/prompts/perplexity-procurelex-research.md`; they are product content and belong in the private ProcureLex repository, where they now live.
+- Removed their links from `.okf/index.md`, `.okf/prompts/index.md` and the publish checklist in `.okf/prompts/codex-update-github-bootstrap-repo.md`.
+- Git history still contains both files; history was not rewritten. Earlier log entries and handoffs that mention them are left as historical record.
+
 ## 2026-09-20
 
 ### V-model three-slice launcher

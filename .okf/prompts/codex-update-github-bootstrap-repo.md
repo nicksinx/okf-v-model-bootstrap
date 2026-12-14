@@ -61,7 +61,6 @@ Confirm these exist (add if missing from canonical source):
 - [ ] `PERPLEXITY.md`, four `skills/perplexity-okf-*/SKILL.md`
 - [ ] `.okf/agents/perplexity.md`, `.okf/agents/perplexity-overflow.md`
 - [ ] `.okf/prompts/perplexity-{custom-instructions,deep-research-setup,overflow-failover,post-curation-smoke-test}.md`
-- [ ] `.okf/prompts/perplexity-procurelex-research.md` (application prompt — include but not required for bootstrap operators)
 
 ### Xcode step 4 (dry — live verification still pending)
 - [ ] `docs/create-new-okf-project-in-xcode.md` (expanded)
@@ -155,7 +154,7 @@ gh pr create --title "OKF bootstrap refinement — Perplexity, Waves 1–3, disp
 
 ## Not in this PR
 - Live Xcode verification (agent rule still draft)
-- ProcureLex application Perplexity Space
+- Application-specific Perplexity Spaces (kept in each application repo, not in this kit)
 
 ## Test plan
 - [ ] Clone fresh from branch; run `scripts/okf-validate`
