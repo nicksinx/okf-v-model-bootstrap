@@ -111,6 +111,6 @@ Live Xcode verification remains pending per `.okf/risks/xcode-live-verification-
 
 # Follow-Up
 
-- User: live build/test on real Apple target when ready (e.g. ProcureLex)
+- User: live build/test on real Apple target when ready (an example Apple-target project)
 - Promote `.okf/agents/xcode-claude.md` only after live evidence
 - Wave 2 dispatch ergonomics (tester/reviewer templates) — independent

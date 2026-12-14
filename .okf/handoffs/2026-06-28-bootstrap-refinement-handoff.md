@@ -22,7 +22,7 @@ generated: { by: process:bootstrap-v02-migration, at: 2026-06-28T00:00:00+01:00 
 
 **Purpose:** Reusable OKF scaffold — `.okf` bundle, thin tool adapters, helper scripts, canonical skills, five-service LLM ops model, Perplexity research/overflow layer, continuous-improvement repo.
 
-**Operator intent:** Continue refining bootstrap kit and OKF ways of working. **ProcureLex application research is deferred** (prompt exists at `.okf/prompts/perplexity-procurelex-research.md` but not actioned).
+**Operator intent:** Continue refining bootstrap kit and OKF ways of working. **Application-specific research is deferred** (an application prompt once existed in the kit and has been removed to keep the kit project-agnostic).
 
 ---
 
@@ -83,7 +83,7 @@ Read before changing files: `.okf/index.md` → `.okf/project.md` → `docs/okf-
 
 - Brief: references vs docs, maintenance checklist, bootstrap path note
 - Perplexity files guide: brief-once, Tier 6 optional
-- Deferred: `.okf/prompts/perplexity-procurelex-research.md` (application Space — not started)
+- Deferred: application-specific Perplexity Space prompt (not started; removed from the kit)
 
 ---
 
@@ -135,7 +135,7 @@ Candidate areas:
 
 ## Out of scope (for now)
 
-- **ProcureLex** application Perplexity Space / feeds-corpus research
+- Application-specific Perplexity Space / research
 - Promoting `.okf/agents/xcode-claude.md` from `draft` (needs real Xcode verification)
 - Optional research: Perplexity file limits, Computer skills vs Project Skills (#10 in improvements)
 

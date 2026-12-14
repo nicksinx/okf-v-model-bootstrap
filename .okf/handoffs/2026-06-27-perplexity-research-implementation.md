@@ -46,7 +46,7 @@ See `.okf/log.md` entry 2026-06-27 (Perplexity research implementation).
 # Next Recommended Actions
 
 1. Run Codex bootstrap propagation prompt to sync scaffold with bootstrap repo.
-2. Live-test Perplexity attachment tier list on a real project (e.g. ProcureLex).
+2. Live-test Perplexity attachment tier list on a real project (an example project).
 3. Promote selected research findings to `.okf/decisions/` or requirements after review.
 
 # Validation Needed

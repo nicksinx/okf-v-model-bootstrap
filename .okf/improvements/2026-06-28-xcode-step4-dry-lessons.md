@@ -41,7 +41,7 @@ Project-1 bootstrap refinement backlog item 3. Prior xcode guide was ~43 lines; 
 - [x] Add dry verification checklist prompt
 - [x] Dispatch dry-run evidence
 - [x] Risk + handoff template
-- [ ] Live Xcode verification (user / ProcureLex)
+- [ ] Live Xcode verification (user / an Apple-target project)
 - [ ] Promote `.okf/agents/xcode-claude.md` after live evidence
 
 # Related Concepts
@@ -52,4 +52,4 @@ Project-1 bootstrap refinement backlog item 3. Prior xcode guide was ~43 lines; 
 
 # Review Cadence
 
-Revisit when ProcureLex or another Apple target enters Xcode step 4.
+Revisit when a real Apple target enters Xcode step 4.
