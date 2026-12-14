@@ -33,8 +33,8 @@ Wave 3 **dry** work complete in Project-1. Service 4 is documented, checklist-dr
 # Decisions Made
 
 - Dry PASS does **not** promote xcode-claude agent rule
-- Live verification explicitly deferred until real Apple target (e.g. ProcureLex)
-- ProcureLex Perplexity Space still out of scope
+- Live verification explicitly deferred until real Apple target (an example project)
+- Application Perplexity Space still out of scope
 
 # Files Changed
 
@@ -53,7 +53,7 @@ See log entry 2026-06-28 Wave 3.
 | 1 | Wave 2 dispatch ergonomics | Claude |
 | 2 | Live Xcode verification on Apple target | User |
 | 3 | Promote xcode-claude agent rule after live evidence | Cursor/User |
-| — | ProcureLex application Space | Deferred |
+| — | Application Perplexity Space | Deferred |
 
 # Validation Needed
 

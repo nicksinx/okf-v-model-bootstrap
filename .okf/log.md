@@ -2,11 +2,11 @@
 
 ## 2026-12-14
 
-### Removed product-specific ProcureLex files from the public kit
+### Made the kit project-agnostic
 
-- Removed `intake/procurelex.yaml` and `.okf/prompts/perplexity-procurelex-research.md`; they are product content and belong in the private ProcureLex repository, where they now live.
+- Removed a product intake file (`intake/<product>.yaml`) and a product-specific Perplexity research prompt; they are product content and now live in that product's private repository.
 - Removed their links from `.okf/index.md`, `.okf/prompts/index.md` and the publish checklist in `.okf/prompts/codex-update-github-bootstrap-repo.md`.
-- Git history still contains both files; history was not rewritten. Earlier log entries and handoffs that mention them are left as historical record.
+- Reworded earlier log entries, handoffs, improvement/test notes and the new-project risk template to generic wording so no product name remains in the current tree. Git history still contains the removed files and original wording; history was not rewritten.
 
 ## 2026-09-20
 
@@ -98,7 +98,7 @@
 - Updated `.okf/prompts/perplexity-custom-instructions.md` — read brief before re-deriving policy.
 - Updated `docs/perplexity-project-files-and-skills.md` — brief once rule, Tier 6 optional improvements.
 - Updated `skills/create-new-okf-project/SKILL.md` — bootstrap kit path guidance.
-- Added `.okf/prompts/perplexity-procurelex-research.md` for application research (ProcureLex).
+- Added an application-specific Perplexity research prompt (later removed; see 2026-12-14).
 
 
 ### Batch 2 — Perplexity Space curation
